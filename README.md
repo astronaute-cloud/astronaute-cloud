@@ -135,10 +135,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bakhshi-Faisal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bakhshi-Faisal&layout=compact&theme=tokyonight&hide_border=true" alt="Top langages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=astronaute-cloud&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=astronaute-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top langages" />
 
-<img src="https://streak-stats.demolab.com?user=Bakhshi-Faisal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=astronaute-cloud&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -148,6 +148,6 @@
 
 *« Le code, c'est comme l'espace : plus on explore, plus on découvre. »* 🌌
 
-![Visitors](https://komarev.com/ghpvc/?username=Bakhshi-Faisal&color=38BDF8&style=flat-square&label=Visiteurs)
+![Visitors](https://komarev.com/ghpvc/?username=astronaute-cloud&color=38BDF8&style=flat-square&label=Visiteurs)
 
 </div>
